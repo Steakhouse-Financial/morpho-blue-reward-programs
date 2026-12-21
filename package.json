@@ -94,6 +94,10 @@
     ]
   },
   "resolutions": {
-    "ws": "^8.21.0"
+    "ws": "^8.21.0",
+    "cross-spawn": "^7.1.2",
+    "picomatch": "^2.3.2",
+    "bn.js": "^5.2.3",
+    "@babel/core": "^7.29.6"
   }
 }
